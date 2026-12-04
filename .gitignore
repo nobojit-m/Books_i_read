@@ -1,0 +1,8 @@
+# Editor / OS housekeeping — PDFs are intentionally NOT ignored (tracked via Git LFS, see .gitattributes)
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
